@@ -1,3 +1,5 @@
 <Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="../AkvelonCodingTask.Tests/AkvelonCodingTask.Tests.csproj" />
   <Project Path="AkvelonCodingTask.csproj" />
 </Solution>

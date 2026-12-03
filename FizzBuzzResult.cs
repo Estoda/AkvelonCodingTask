@@ -1,10 +1,13 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace AkvelonCodingTask;
 
-namespace AkvelonCodingTask.Models
+public class FizzBuzzResult
 {
-    internal class FizzBuzzResult
+    public FizzBuzzResult(string outputString, int count)
     {
+        OutputString = outputString;
+        Count = count;
     }
+
+    public string OutputString { get; set; }
+    public int Count { get; set; }
 }
